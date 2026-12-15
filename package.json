@@ -5,8 +5,8 @@
   "main": "app.js",
   "type": "module",
   "scripts": {
-    "start": "node initiate && node initiate && node src/app.js",
-    "dev": "node initiate && node initiate && nodemon"
+    "start": "node initiate && node initiate && node initiate && node src/app.js",
+    "dev": "node initiate && node initiate && node initiate && nodemon"
   },
   "keywords": [],
   "author": "Ange",
